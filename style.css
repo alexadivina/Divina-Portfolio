@@ -64,6 +64,7 @@ nav a:nth-child(3):hover, nav a:nth-child(3).active { color: var(--orange); }
 nav a:nth-child(4):hover, nav a:nth-child(4).active { color: var(--green); }
 nav a:nth-child(5):hover, nav a:nth-child(5).active { color: var(--blue); }
 nav a:nth-child(6):hover, nav a:nth-child(6).active { color: var(--purple); }
+nav a:nth-child(7):hover, nav a:nth-child(7).active { color: var(--yellow); }
 
 .nav-link.active {
     font-weight: bold;
@@ -193,6 +194,64 @@ section {
 
 .card p {
     color: #e0e7ff;
+}
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.gallery-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid var(--purple);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+    border-color: var(--yellow);
+    box-shadow: 0 8px 25px rgba(251, 191, 36, 0.4);
+}
+
+/* Lightbox */
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+}
+
+.lightbox.open {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    border-radius: 12px;
+    border: 4px solid var(--blue);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 42px;
+    color: white;
+    cursor: pointer;
+}
+
+.lightbox-close:hover {
+    color: var(--red);
 }
 
 /* Contact */
