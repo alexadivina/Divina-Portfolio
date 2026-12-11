@@ -6,9 +6,6 @@
     <title>My Portfolio - Alexa Miles Divina</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    
-</head>
 
 <body>
 
@@ -17,6 +14,7 @@
         <nav>
             <a href="#home" class="nav-link">Home</a>
             <a href="#about" class="nav-link">About</a>
+            <a href="#hobbies" class="nav-link">Hobbies</a>
             <a href="#skills" class="nav-link">Skills</a>
             <a href="#projects" class="nav-link">Projects</a>
             <a href="#contact" class="nav-link">Contact</a>
@@ -32,9 +30,31 @@
         <a href="#about" class="btn">Learn More About Me</a>
     </section>
 
-        <section class="about" id="about">
+    <section class="about" id="about">
         <h2 class="section-title">About Me</h2>
         <p>Hi! My name is Alexa "Miles" Mileniña Divina. I am a student interested in technology, programming, and web development. My goal is to improve my coding skills and create useful projects that can help others.</p>
+    </section>
+
+    <section id="hobbies">
+        <h2 class="section-title">Hobbies & Talents</h2>
+        <div class="hobbies-grid">
+            <div class="card">
+                <h3>Hobby 1</h3>
+                <p>Playing Mobile Legends</p>
+            </div>
+            <div class="card">
+                <h3>Hobby 2</h3>
+                <p>Playing Badminton</p>
+            </div>
+            <div class="card">
+                <h3>Talent 1</h3>
+                <p>Dancing</p>
+            </div>
+            <div class="card">
+                <h3>Talent 2</h3>
+                <p>Singing</p>
+            </div>
+        </div>
     </section>
 
     <section id="skills">
@@ -79,13 +99,17 @@
 
     <section class="contact" id="contact">
         <h2 class="section-title">Contact Me</h2>
-        <p>📧 Email: alexa.divina@email.com</p>
+        <p>📧 Email: <a href="mailto:alexa.divina@gmail.com">alexa.divina@gmail.com</a></p>
         <p>📍 Location: Silang Cavite, Philippines</p>
     </section>
 
     <footer>
         <p>&copy; 2026 Alexa "Miles" Mileniña Divina. All rights reserved.</p>
     </footer>
+
+    <!-- Music Player -->
+    <button id="music-btn" class="music-btn" aria-label="Toggle music">🎵</button>
+    <audio id="bg-music" src="Mariah Deborah - Na Para Bang (Official Lyric Visualizer) [CqBQiz6DfBE].mp3" loop></audio>
 
     <script src="script.js"></script>
 </body>
